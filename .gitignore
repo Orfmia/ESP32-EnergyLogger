@@ -1,0 +1,19 @@
+# Arduino / build
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# File con credenziali locali (non pubblicare)
+secrets.h
+*.local.h
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+~$*
+.~lock.*#
